@@ -64,6 +64,19 @@ teams:
       - awrichar
       - peterbroadhurst
       - Chengxuan
+  - name: prover-admins
+    maintainers:
+      - jimthematrix
+    members:
+      - matthew1001
+  - name: prover-committers
+    maintainers:
+      - jimthematrix
+    members:
+      - EnriqueL8
+      - Chengxuan
+      - matthew1001
+      - annamcallister
 
 repositories:
   - name: .github
@@ -96,4 +109,9 @@ repositories:
     teams:
       railgun-admins: admin
       railgun-committers: write
+    visibility: public
+  - name: go-circom-prover
+    teams:
+      prover-admins: admin
+      prover-committers: write
     visibility: public
