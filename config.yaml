@@ -77,6 +77,19 @@ teams:
       - Chengxuan
       - matthew1001
       - annamcallister
+  - name: qurrency-admins
+    maintainers:
+      - jimthematrix
+    members:
+      - matthew1001
+  - name: qurrency-committers
+    maintainers:
+      - jimthematrix
+    members:
+      - EnriqueL8
+      - Chengxuan
+      - matthew1001
+      - annamcallister
 
 repositories:
   - name: .github
@@ -114,4 +127,9 @@ repositories:
     teams:
       prover-admins: admin
       prover-committers: write
+    visibility: public
+  - name: zeto-qurrency
+    teams:
+      qurrency-admins: admin
+      qurrency-committers: write
     visibility: public
